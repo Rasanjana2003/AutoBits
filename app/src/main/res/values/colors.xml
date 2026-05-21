@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#162A97</color>
+    <color name="yellow">#FC7F27</color>
+    <color name="theme_color">#B8860B</color>
+    <color name="theme_color3">#069D0C</color>
+    <color name="theme_color2">#55B00020</color>
+    <color name="search_bar">#E4E1DF</color>
+    <color name="placeholder_color">#DCDCDC</color>
+    <color name="primary">#6200EE</color>
+    <color name="gray">#B6B6B6</color>
+    <color name="string">#12548Bd</color>
+    <color name="hstring">#458d</color>
+</resources>

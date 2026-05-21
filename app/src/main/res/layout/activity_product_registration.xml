@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/_6"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/LinearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Product Condition -->
+
+
+        <TextView
+            android:id="@+id/pr_textview1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+
+            android:hint="@string/product_registration_title1"
+            android:padding="10dp"
+            android:textAlignment="center"
+            android:textColorHint="@color/white"
+
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/pr_textview2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="@string/product_registration_text1"
+            android:paddingBottom="8dp"
+            android:textColorHint="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/conditionGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/pr_radio_new"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/product_registration_text7"
+                android:text="@string/product_registration_text7"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/pr_radio_used"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/product_registration_text8"
+                android:text="@string/product_registration_text8"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:textColorLink="@color/white"
+                android:textSize="16sp" />
+        </RadioGroup>
+
+        <!-- Vehicle Type Dropdown -->
+        <TextView
+            android:id="@+id/pr_textview3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="@string/product_registration_text2"
+            android:paddingTop="16dp"
+            android:textColorHint="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/vehicleTypeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:textColorHint="@color/black" />
+
+        <EditText
+            android:id="@+id/pr_edittext4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/product_registration_text9"
+
+            android:paddingTop="16dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:textSize="16sp" />
+
+        <!-- Price -->
+
+
+        <EditText
+            android:id="@+id/pr_edittext1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/product_registration_text3"
+            android:inputType="numberDecimal"
+            android:paddingTop="16dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:textSize="16sp" />
+
+        <!-- Quantity -->
+
+        <!-- Description -->
+        <EditText
+            android:id="@+id/pr_edittext2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/product_registration_text4"
+            android:inputType="number"
+            android:paddingTop="8dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/pr_edittext3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/product_registration_text5"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:paddingTop="8dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:textSize="16sp" />
+
+        <!-- Image Upload Section -->
+        <TextView
+            android:id="@+id/pr_textview4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="@string/product_registration_text6"
+            android:paddingTop="16dp"
+            android:textColorHint="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Upload Image Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingTop="20dp"
+            android:paddingBottom="18dp">
+
+            <ImageView
+                android:id="@+id/pr_image1"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/image_upload_removebg_preview"
+                android:scaleType="centerCrop"
+                android:src="@drawable/image_upload_removebg_preview" />
+
+            <ImageView
+                android:id="@+id/pr_image2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginStart="8dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/image_upload_removebg_preview" />
+
+            <ImageView
+                android:id="@+id/pr_image3"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginStart="8dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/image_upload_removebg_preview" />
+        </LinearLayout>
+
+        <!-- Register Product Button -->
+
+        <Button
+            android:id="@+id/pr_button2"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/theme_color"
+            android:hint="@string/product_registration_button2"
+            android:padding="12dp"
+            android:textColor="@android:color/white"
+            android:textColorHint="@color/white" />
+    </LinearLayout>
+
+</ScrollView>

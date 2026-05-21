@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="lk.myapplication.autobits.navdrawer.fragments.HomeFragment"
+        android:label="@string/navigation_text1"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_cart"
+        android:name="lk.myapplication.autobits.navdrawer.fragments.CartFragment"
+        android:label="@string/navigation_text2"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/navigation_wishlist"
+        android:name="lk.myapplication.autobits.navdrawer.fragments.WishlistFragment"
+        android:label="@string/navigation_text3"
+        tools:layout="@layout/fragment_wishlist" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="lk.myapplication.autobits.navdrawer.fragments.ProfileFragment"
+        android:label="@string/navigation_text4"
+        tools:layout="@layout/fragment_profile" />
+
+
+</navigation>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/_6"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Search Bar -->
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="87dp"
+        android:backgroundTint="@color/white"
+        android:hint="@string/manage_product_title1"
+        android:padding="20dp"
+        android:textAlignment="center"
+        android:textColorHint="@color/white"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <SearchView
+        android:id="@+id/searchBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/searchbar"
+        android:iconifiedByDefault="false"
+        android:padding="10dp"
+        android:queryHint="@string/manage_product_Search_product"
+        android:textColorHint="@color/white" />
+
+
+    <!-- Category Selection -->
+
+    <!-- Product Name -->
+    <Spinner
+        android:id="@+id/categorySpinner"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:background="@android:color/transparent"
+        android:popupBackground="@color/white" />
+
+    <EditText
+        android:id="@+id/productName"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="@string/manage_product_text1"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white" />
+
+    <!-- Product Description -->
+    <EditText
+        android:id="@+id/productDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/manage_product_text2"
+        android:inputType="textMultiLine"
+        android:minHeight="100dp"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white" />
+
+    <!-- Price and Quantity -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/productPrice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/manage_product_text3"
+            android:inputType="numberDecimal"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white" />
+
+        <EditText
+            android:id="@+id/productQuantity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/manage_product_text4"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white" />
+    </LinearLayout>
+
+    <!-- Image Selection -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+
+        <ImageView
+            android:id="@+id/image1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/image_upload_removebg_preview" />
+
+        <ImageView
+            android:id="@+id/image2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/image_upload_removebg_preview" />
+
+        <ImageView
+            android:id="@+id/image3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/image_upload_removebg_preview" />
+    </LinearLayout>
+
+    <!-- Select Image Button -->
+    <Button
+        android:id="@+id/selectImageButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/black"
+        android:hint="@string/manage_product_button1"
+        android:text="Select Image"
+        android:textColorHint="@color/white" />
+
+    <!-- Update & Delete Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+
+        <Button
+            android:id="@+id/updateButton"
+
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/theme_color"
+            android:hint="@string/manage_product_button2"
+            android:text="Update Product"
+            android:textColorHint="@color/white"
+            android:textColorLink="@color/white"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/deleteButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@android:color/holo_red_light"
+            android:hint="@string/manage_product_button3"
+            android:text="Delete Product"
+            android:textColorHint="@color/white"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</LinearLayout>
